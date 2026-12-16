@@ -4,7 +4,7 @@ Plain HTML/CSS/JS. No build step. Open `index.html` or upload the folder to any 
 
 ## Pages
 - `index.html` — Home · `consulting.html` — Consulting · `ksic.html` — KSIC
-- `coming-soon.html` — placeholder; every page that does not exist yet (About, Education, Business Services, News, Privacy Policy, Cookie Notice) links here.
+- `about`, `education`, `services`, `news`, `privacy`, `cookies` (.html)
 
 ## Languages (EN / KO / RU / KK)
 - Switcher: top bar and footer. Choice is saved in localStorage and carried through links as `?lang=xx`; first visit follows the browser language. Direct link example: `index.html?lang=kk`.
@@ -13,7 +13,7 @@ Plain HTML/CSS/JS. No build step. Open `index.html` or upload the folder to any 
 - KO/RU/KK were machine-translated: please have native speakers review them (especially Kazakh and legal/business terms).
 
 ## Contact forms
-Submitting opens the visitor's email app (mailto: hyohyunpark@gmail.com). To use a real backend, replace the `location.href = 'mailto:…'` line in `assets/js/main.js`.
+Sent through formsubmit.co to info@dreambridgegroup.org. Submit once on the live site, then click the activation link in that mailbox.
 
 ## Notes
 - Fonts load from Google Fonts (Inter, Noto Sans KR).
