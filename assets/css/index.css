@@ -80,5 +80,7 @@ section:not(.hero) .hp [style*="display:grid"]>*:nth-child(n+6){animation-range:
 .photo.dk{background:linear-gradient(135deg,#1c4d82,#245f9c);border-color:rgba(255,255,255,.35);color:#bfe0fa}
 .photo.dk b{color:#fff}
 .photo.dk span{color:#bfe0fa}
-@media(max-width:980px){.stage{width:560px!important;height:470px!important;transform:scale(.8)!important;transform-origin:left top!important;margin-bottom:-94px}}
-@media(max-width:600px){.stage{transform:scale(.62)!important;margin-bottom:-178px}}
+/* FIX: scaled 3D stage no longer overflows sideways (negative margins cancel the unscaled layout size) */
+.hero{overflow:hidden}
+@media(max-width:980px){.stage{width:560px!important;height:470px!important;transform:scale(.8)!important;transform-origin:left top!important;margin-right:-112px;margin-bottom:-94px}}
+@media(max-width:600px){.stage{transform:scale(.56)!important;margin-right:-246px;margin-bottom:-207px}}
