@@ -24,6 +24,9 @@
       var parts=h.split('#'), base=parts[0].split('?')[0];
       a.setAttribute('href',base+(lang==='en'?'':'?lang='+lang)+(parts[1]?'#'+parts[1]:''));
     });
+    var ph={name:'f_name',organization:'f_org',country:'f_country',email:'f_email',message:'f_msg'};
+    document.querySelectorAll('form [name]').forEach(function(x){if(ph[x.name])x.placeholder=D.ui[ph[x.name]][i]});
+    document.querySelectorAll('[data-ph]').forEach(function(x){x.textContent=D.ui[x.dataset.ph][i]});
     try{localStorage.setItem(KEY,lang)}catch(e){}
     document.body.setAttribute('data-lang',lang);
   }
@@ -33,13 +36,13 @@
     var a=e.target.closest&&e.target.closest('a[data-lang]'); if(a){e.preventDefault();apply(a.dataset.lang);return;}
     var l=e.target.closest&&e.target.closest('.mmp a'); if(l){var d=l.closest('details'); if(d) d.open=false;}
   });
-  /* contact forms: opens the visitor's email app. Replace with your own endpoint when a backend exists. */
+  /* contact forms: sent to info@ through formsubmit.co (activate once from that mailbox). */
   function setupForms(){
     document.querySelectorAll('form').forEach(function(f){
       var inp=f.querySelectorAll('input[type=text],input[type=email]'), sel=f.querySelector('select'), ta=f.querySelector('textarea'), cb=f.querySelector('input[type=checkbox]'), btn=f.querySelector('button');
       var names=['name','organization','country','email']; inp.forEach(function(x,i){x.name=names[i]||('f'+i)});
       if(sel) sel.name='type'; if(ta) ta.name='message'; if(cb){cb.name='consent';cb.required=true}
-      if(inp[0]) inp[0].required=true; if(inp[3]) inp[3].required=true;
+      if(inp[0]) inp[0].required=true; if(inp[3]) inp[3].required=true; if(sel) sel.required=true; if(ta) ta.required=true;
       if(btn) btn.type='submit';
       var note=document.createElement('p'); note.className='form-note'; note.setAttribute('role','status'); f.appendChild(note);
       f.addEventListener('submit',function(e){
@@ -48,11 +51,13 @@
         var g=function(n){var x=f.elements[n];return x?x.value:''};
         var subject='[Website inquiry] '+(sel?sel.value:'')+' - '+g('name');
         var body='Name: '+g('name')+'\nOrganization: '+g('organization')+'\nCountry: '+g('country')+'\nEmail: '+g('email')+'\nType: '+(sel?sel.value:'')+'\n\n'+g('message');
-        note.textContent=D.ui.sent[i];
-        location.href='mailto:hyohyunpark@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+        note.textContent=D.ui.sending[i]; btn.disabled=true;
+        fetch('https://formsubmit.co/ajax/info@dreambridgegroup.org',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:subject,name:g('name'),email:g('email'),message:body})})
+          .then(function(r){return r.json()}).then(function(r){if(String(r.success)!=='true')throw 0; f.reset(); note.textContent=D.ui.sent[i];})
+          .catch(function(){note.textContent=D.ui.fail[i];}).then(function(){btn.disabled=false;});
       });
     });
   }
-  function init(){apply(pick());setupForms();}
+  function init(){setupForms();apply(pick());}
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
 })();

@@ -8,10 +8,10 @@ window.I18N={
  ],
  "units": {
   "t001": [
-   "Almaty, Kazakhstan · hyohyunpark@gmail.com",
-   "카자흐스탄 알마티 · hyohyunpark@gmail.com",
-   "Алматы, Казахстан · hyohyunpark@gmail.com",
-   "Алматы, Қазақстан · hyohyunpark@gmail.com"
+   "Almaty, Kazakhstan · info@dreambridgegroup.org",
+   "카자흐스탄 알마티 · info@dreambridgegroup.org",
+   "Алматы, Казахстан · info@dreambridgegroup.org",
+   "Алматы, Қазақстан · info@dreambridgegroup.org"
   ],
   "t002": [
    "Home",
@@ -158,14 +158,14 @@ window.I18N={
    "Біз кімбіз"
   ],
   "t026": [
-   "Dream Bridge Group is a Kazakhstan-based business consulting and international cooperation group connecting Korean companies, Kazakhstan businesses and educational institutions.",
-   "Dream Bridge Group은 카자흐스탄에 기반을 둔 비즈니스 컨설팅 및 국제 협력 그룹으로, 한국 기업과 카자흐스탄 기업, 교육기관을 연결합니다.",
+   "Dream Bridge Group is a business partner connecting Korea and Kazakhstan.",
+   "드림브릿지 그룹은 한국과 카자흐스탄을 잇는 비즈니스 파트너입니다.",
    "Dream Bridge Group — консалтинговая группа и группа международного сотрудничества с головным офисом в Казахстане, которая связывает корейские компании, казахстанский бизнес и образовательные учреждения.",
    "Dream Bridge Group — Қазақстанда орналасқан бизнес-консалтинг және халықаралық ынтымақтастық тобы, ол корей компанияларын, қазақстандық бизнесті және білім беру мекемелерін байланыстырады."
   ],
   "t027": [
-   "With extensive experience in Kazakhstan's energy industry, business development and local networks, we support our clients throughout the entire business process — from market research and investment evaluation to company establishment and local business operations.",
-   "카자흐스탄 에너지 산업과 사업 개발, 현지 네트워크에서 쌓은 풍부한 경험을 바탕으로, 시장 조사와 투자 평가부터 법인 설립과 현지 사업 운영까지 비즈니스 전 과정을 지원합니다.",
+   "Drawing on local knowledge of Kazakhstan and our executives' industry experience, we support oil & gas and mineral resource research and consulting, market and company research, legal, tax and accounting services, and local company setup and operation. We work with local law firms and specialists from business review to on-the-ground execution.",
+   "카자흐스탄 현지에 대한 이해와 경영진의 산업 경험을 바탕으로 석유·가스 및 광물 자원 조사·컨설팅, 시장·기업 조사, 법률·세무·회계 지원, 현지 법인 설립과 운영을 돕습니다. 현지 법률사무소 및 분야별 전문가와 협력해 고객의 사업 검토부터 현지 실행까지 함께합니다.",
    "Опираясь на богатый опыт в энергетике Казахстана, развитии бизнеса и местных связях, мы сопровождаем клиентов на всех этапах — от исследования рынка и оценки инвестиций до создания компании и ведения бизнеса на месте.",
    "Қазақстанның энергетика саласындағы, бизнесті дамытудағы және жергілікті байланыстардағы бай тәжірибемізге сүйене отырып, нарықты зерттеуден және инвестицияны бағалаудан бастап компания құруға және жергілікті бизнесті жүргізуге дейінгі барлық кезеңде клиенттерді қолдаймыз."
   ],
@@ -854,10 +854,10 @@ window.I18N={
    "Бизнесіңізді Қазақстандағы жаңа мүмкіндіктермен байланыстыруға дайынбыз."
   ],
   "t142": [
-   "<b>DREAM BRIDGE GROUP</b><br/>Almaty, Kazakhstan<br/>Email: hyohyunpark@gmail.com<br/><span style=\"opacity:.8\">Business Consulting · Partnership · International Cooperation</span>",
-   "<b>DREAM BRIDGE GROUP</b><br/>카자흐스탄 알마티<br/>이메일: hyohyunpark@gmail.com<br/><span style=\"opacity:.8\">비즈니스 컨설팅 · 파트너십 · 국제 협력</span>",
-   "<b>DREAM BRIDGE GROUP</b><br/>Алматы, Казахстан<br/>Эл. почта: hyohyunpark@gmail.com<br/><span style=\"opacity:.8\">Бизнес-консалтинг · Партнёрство · Международное сотрудничество</span>",
-   "<b>DREAM BRIDGE GROUP</b><br/>Алматы, Қазақстан<br/>Эл. пошта: hyohyunpark@gmail.com<br/><span style=\"opacity:.8\">Бизнес-консалтинг · Серіктестік · Халықаралық ынтымақтастық</span>"
+   "<b>DREAM BRIDGE GROUP</b><br/>Almaty, Kazakhstan<br/>Email: info@dreambridgegroup.org<br/><span style=\"opacity:.8\">Business Consulting · Partnership · International Cooperation</span>",
+   "<b>DREAM BRIDGE GROUP</b><br/>카자흐스탄 알마티<br/>이메일: info@dreambridgegroup.org<br/><span style=\"opacity:.8\">비즈니스 컨설팅 · 파트너십 · 국제 협력</span>",
+   "<b>DREAM BRIDGE GROUP</b><br/>Алматы, Казахстан<br/>Эл. почта: info@dreambridgegroup.org<br/><span style=\"opacity:.8\">Бизнес-консалтинг · Партнёрство · Международное сотрудничество</span>",
+   "<b>DREAM BRIDGE GROUP</b><br/>Алматы, Қазақстан<br/>Эл. пошта: info@dreambridgegroup.org<br/><span style=\"opacity:.8\">Бизнес-консалтинг · Серіктестік · Халықаралық ынтымақтастық</span>"
   ],
   "t143": [
    "Name",
@@ -1532,10 +1532,10 @@ window.I18N={
    "УНИВЕРСИТЕТТЕР ЖЕЛІСІ"
   ],
   "t255": [
-   "4 Universities",
-   "4개 대학",
-   "4 университета",
-   "4 университет"
+   "5 Universities",
+   "5개 대학",
+   "5 университетов",
+   "5 университет"
   ],
   "t256": [
    "Each chapter page will feature the university logo, activities and an Instagram link.",
@@ -1586,8 +1586,8 @@ window.I18N={
    "Әлеуметтік желідегі университет бөлімшелері"
   ],
   "t264": [
-   "Each chapter's profile, activity photos and videos, event and forum posts, and introductions of new universities. Links go live once each chapter's official account is confirmed.",
-   "각 지부의 프로필, 활동 사진·영상, 행사·포럼 게시물, 새 대학 소개를 만나보세요. 지부별 공식 계정이 확정되면 링크가 활성화됩니다.",
+   "Follow each chapter's activities, events and forums on its official Instagram.",
+   "각 대학 지부의 활동, 행사, 포럼 소식을 공식 Instagram에서 확인하세요.",
    "Профиль каждого отделения, фото и видео с мероприятий, публикации о событиях и форумах, а также представления новых университетов. Ссылки станут активными после подтверждения официальных аккаунтов отделений.",
    "Әр бөлімшенің профилі, іс-шара фотолары мен бейнелері, іс-шара және форум жарияланымдары, жаңа университеттерді таныстыру. Сілтемелер бөлімшелердің ресми аккаунттары расталғаннан кейін іске қосылады."
   ],
@@ -1640,10 +1640,10 @@ window.I18N={
    "KSIC университеттерінің қызметі"
   ],
   "t273": [
-   "[Latest post]",
-   "[최신 게시물]",
-   "[Последняя публикация]",
-   "[Соңғы жарияланым]"
+   "See chapter Instagram",
+   "지부 Instagram에서 확인",
+   "См. Instagram отделений",
+   "Бөлімшелердің Instagram парақшасынан қараңыз"
   ],
   "t274": [
    "International Youth Forum",
@@ -1700,10 +1700,10 @@ window.I18N={
    "Университеттер мен ұйымдардан KSIC және университеттермен ынтымақтастық бойынша сұраулар."
   ],
   "t283": [
-   "<b>DREAM BRIDGE GROUP</b><br/>Almaty, Kazakhstan<br/>Email: hyohyunpark@gmail.com<br/><span style=\"opacity:.8\">University Chapters · Youth Exchange · International Forums</span>",
-   "<b>DREAM BRIDGE GROUP</b><br/>카자흐스탄 알마티<br/>이메일: hyohyunpark@gmail.com<br/><span style=\"opacity:.8\">대학 지부 · 청년 교류 · 국제 포럼</span>",
-   "<b>DREAM BRIDGE GROUP</b><br/>Алматы, Казахстан<br/>Эл. почта: hyohyunpark@gmail.com<br/><span style=\"opacity:.8\">Университетские отделения · Молодёжный обмен · Международные форумы</span>",
-   "<b>DREAM BRIDGE GROUP</b><br/>Алматы, Қазақстан<br/>Эл. пошта: hyohyunpark@gmail.com<br/><span style=\"opacity:.8\">Университет бөлімшелері · Жастар алмасуы · Халықаралық форумдар</span>"
+   "<b>DREAM BRIDGE GROUP</b><br/>Almaty, Kazakhstan<br/>Email: info@dreambridgegroup.org<br/><span style=\"opacity:.8\">University Chapters · Youth Exchange · International Forums</span>",
+   "<b>DREAM BRIDGE GROUP</b><br/>카자흐스탄 알마티<br/>이메일: info@dreambridgegroup.org<br/><span style=\"opacity:.8\">대학 지부 · 청년 교류 · 국제 포럼</span>",
+   "<b>DREAM BRIDGE GROUP</b><br/>Алматы, Казахстан<br/>Эл. почта: info@dreambridgegroup.org<br/><span style=\"opacity:.8\">Университетские отделения · Молодёжный обмен · Международные форумы</span>",
+   "<b>DREAM BRIDGE GROUP</b><br/>Алматы, Қазақстан<br/>Эл. пошта: info@dreambridgegroup.org<br/><span style=\"opacity:.8\">Университет бөлімшелері · Жастар алмасуы · Халықаралық форумдар</span>"
   ],
   "t284": [
    "University / Organization",
@@ -1812,6 +1812,270 @@ window.I18N={
    "산업 뉴스 · 비즈니스 정보 · KSIC 뉴스",
    "Новости отрасли · Бизнес-информация · Новости KSIC",
    "Сала жаңалықтары · Бизнес ақпарат · KSIC жаңалықтары"
+  ],
+  "n001": [
+   "Dream Bridge Group is a business partner connecting Korea and Kazakhstan.",
+   "드림브릿지 그룹은 한국과 카자흐스탄을 잇는 비즈니스 파트너입니다.",
+   "Dream Bridge Group is a business partner connecting Korea and Kazakhstan.",
+   "Dream Bridge Group is a business partner connecting Korea and Kazakhstan."
+  ],
+  "n002": [
+   "Drawing on local knowledge of Kazakhstan and our executives' industry experience, we support oil & gas and mineral resource research and consulting, market and company research, legal, tax and accounting services, and local company setup and operation. We work with local law firms and specialists from business review to on-the-ground execution.",
+   "카자흐스탄 현지에 대한 이해와 경영진의 산업 경험을 바탕으로 석유·가스 및 광물 자원 조사·컨설팅, 시장·기업 조사, 법률·세무·회계 지원, 현지 법인 설립과 운영을 돕습니다. 현지 법률사무소 및 분야별 전문가와 협력해 고객의 사업 검토부터 현지 실행까지 함께합니다.",
+   "Drawing on local knowledge of Kazakhstan and our executives' industry experience, we support oil & gas and mineral resource research and consulting, market and company research, legal, tax and accounting services, and local company setup and operation. We work with local law firms and specialists from business review to on-the-ground execution.",
+   "Drawing on local knowledge of Kazakhstan and our executives' industry experience, we support oil & gas and mineral resource research and consulting, market and company research, legal, tax and accounting services, and local company setup and operation. We work with local law firms and specialists from business review to on-the-ground execution."
+  ],
+  "n003": [
+   "Leadership",
+   "경영진",
+   "Leadership",
+   "Leadership"
+  ],
+  "n004": [
+   "Hyohyun Park | CEO",
+   "박효현 | CEO",
+   "Hyohyun Park | CEO",
+   "Hyohyun Park | CEO"
+  ],
+  "n005": [
+   "Kazakhstan market and company research and analysis<br>Former Technical Director of Altius, KNOC Kazakhstan",
+   "카자흐스탄 시장과 기업 조사·분석<br>전 Technical Director of Altius, KNOC Kazakhstan",
+   "Kazakhstan market and company research and analysis<br>Former Technical Director of Altius, KNOC Kazakhstan",
+   "Kazakhstan market and company research and analysis<br>Former Technical Director of Altius, KNOC Kazakhstan"
+  ],
+  "n006": [
+   "Sungjin Jang | COO",
+   "장성진 | COO",
+   "Sungjin Jang | COO",
+   "Sungjin Jang | COO"
+  ],
+  "n007": [
+   "Oil and gas field evaluation and operation<br>Former Exploration Manager of KNOC Kazakhstan<br>Former VP of New Ventures",
+   "석유·가스전 평가와 운영<br>전 Exploration Manager of KNOC Kazakhstan<br>전 VP of New Ventures",
+   "Oil and gas field evaluation and operation<br>Former Exploration Manager of KNOC Kazakhstan<br>Former VP of New Ventures",
+   "Oil and gas field evaluation and operation<br>Former Exploration Manager of KNOC Kazakhstan<br>Former VP of New Ventures"
+  ],
+  "n008": [
+   "Our Strengths",
+   "우리의 강점",
+   "Our Strengths",
+   "Our Strengths"
+  ],
+  "n009": [
+   "Field experience",
+   "현장 경험",
+   "Field experience",
+   "Field experience"
+  ],
+  "n010": [
+   "Practical direction based on our executives’ experience and know-how in Kazakhstan’s industries.",
+   "경영진이 카자흐스탄 산업 현장에서 쌓은 경험과 사업 노하우를 바탕으로 실무적인 방향을 제시합니다.",
+   "Practical direction based on our executives’ experience and know-how in Kazakhstan’s industries.",
+   "Practical direction based on our executives’ experience and know-how in Kazakhstan’s industries."
+  ],
+  "n011": [
+   "Local research",
+   "현지 조사 역량",
+   "Local research",
+   "Local research"
+  ],
+  "n012": [
+   "We research markets, companies, regulations and resource projects to support decisions.",
+   "시장과 기업, 법령·규제, 자원 사업 정보를 조사·분석해 사업 검토와 의사결정을 지원합니다.",
+   "We research markets, companies, regulations and resource projects to support decisions.",
+   "We research markets, companies, regulations and resource projects to support decisions."
+  ],
+  "n013": [
+   "Expert network",
+   "폭넓은 전문가 네트워크",
+   "Expert network",
+   "Expert network"
+  ],
+  "n014": [
+   "We connect you with local law firms and specialists.",
+   "현지 법률사무소와 분야별 전문가를 연결해 사업에 필요한 지원을 제공합니다.",
+   "We connect you with local law firms and specialists.",
+   "We connect you with local law firms and specialists."
+  ],
+  "n015": [
+   "End-to-end support",
+   "사업 전 과정 지원",
+   "End-to-end support",
+   "End-to-end support"
+  ],
+  "n016": [
+   "From research and evaluation to incorporation, management and operation.",
+   "조사와 평가부터 법인 설립, 현지 관리와 운영까지 필요한 서비스를 연계합니다.",
+   "From research and evaluation to incorporation, management and operation.",
+   "From research and evaluation to incorporation, management and operation."
+  ],
+  "n017": [
+   "Understanding both countries",
+   "한국과 카자흐스탄에 대한 이해",
+   "Understanding both countries",
+   "Understanding both countries"
+  ],
+  "n018": [
+   "We understand both business environments and help companies and local partners communicate.",
+   "양국의 비즈니스 환경과 협업 방식을 이해하고, 기업과 현지 파트너 간의 원활한 소통을 돕습니다.",
+   "We understand both business environments and help companies and local partners communicate.",
+   "We understand both business environments and help companies and local partners communicate."
+  ],
+  "n019": [
+   "Import",
+   "수입",
+   "Import",
+   "Import"
+  ],
+  "n020": [
+   "Product and supplier research and import procedure support between Korea and Kazakhstan.",
+   "한국·카자흐스탄 간 품목·공급사 조사와 수입 절차를 지원합니다.",
+   "Product and supplier research and import procedure support between Korea and Kazakhstan.",
+   "Product and supplier research and import procedure support between Korea and Kazakhstan."
+  ],
+  "n021": [
+   "Distribution",
+   "유통",
+   "Distribution",
+   "Distribution"
+  ],
+  "n022": [
+   "Local partner search and distribution channel review.",
+   "현지 파트너 발굴과 유통 채널 검토를 돕습니다.",
+   "Local partner search and distribution channel review.",
+   "Local partner search and distribution channel review."
+  ],
+  "n023": [
+   "Tourism",
+   "관광",
+   "Tourism",
+   "Tourism"
+  ],
+  "n024": [
+   "Business visit and tour planning, interpretation and local arrangements.",
+   "비즈니스 방문·관광 일정 기획, 통역, 현지 준비를 돕습니다.",
+   "Business visit and tour planning, interpretation and local arrangements.",
+   "Business visit and tour planning, interpretation and local arrangements."
+  ],
+  "n025": [
+   "Recruitment",
+   "채용",
+   "Recruitment",
+   "Recruitment"
+  ],
+  "n026": [
+   "Local staff search and hiring support.",
+   "현지 인력 탐색과 채용 절차를 지원합니다.",
+   "Local staff search and hiring support.",
+   "Local staff search and hiring support."
+  ],
+  "n027": [
+   "There are no posts yet. Industry news, business information and KSIC news will be published here. For current KSIC activities, see the chapter Instagram accounts.",
+   "아직 등록된 소식이 없습니다. 산업 뉴스, 비즈니스 정보, KSIC 소식을 이곳에 게시합니다. 최근 KSIC 활동은 대학 지부 Instagram에서 확인하세요.",
+   "There are no posts yet. Industry news, business information and KSIC news will be published here. For current KSIC activities, see the chapter Instagram accounts.",
+   "There are no posts yet. Industry news, business information and KSIC news will be published here. For current KSIC activities, see the chapter Instagram accounts."
+  ],
+  "n028": [
+   "What we collect",
+   "수집 항목",
+   "What we collect",
+   "What we collect"
+  ],
+  "n029": [
+   "Name, email, inquiry type, message; optionally company/organization and country.",
+   "이름, 이메일, 문의 유형, 메시지 (선택: 회사·기관명, 국가)",
+   "Name, email, inquiry type, message; optionally company/organization and country.",
+   "Name, email, inquiry type, message; optionally company/organization and country."
+  ],
+  "n030": [
+   "Purpose",
+   "이용 목적",
+   "Purpose",
+   "Purpose"
+  ],
+  "n031": [
+   "To answer your inquiry and follow up on it.",
+   "문의 답변 및 후속 상담",
+   "To answer your inquiry and follow up on it.",
+   "To answer your inquiry and follow up on it."
+  ],
+  "n032": [
+   "Retention",
+   "보유 기간",
+   "Retention",
+   "Retention"
+  ],
+  "n033": [
+   "Deleted one year after the inquiry is closed, unless the law requires longer.",
+   "문의 처리 완료 후 1년 보관 후 파기합니다. 법령상 보존 의무가 있으면 그에 따릅니다.",
+   "Deleted one year after the inquiry is closed, unless the law requires longer.",
+   "Deleted one year after the inquiry is closed, unless the law requires longer."
+  ],
+  "n034": [
+   "Processing by third parties",
+   "처리 위탁 및 국외 이전",
+   "Processing by third parties",
+   "Processing by third parties"
+  ],
+  "n035": [
+   "Form submissions are delivered to our mailbox by FormSubmit (formsubmit.co), a service outside your country.",
+   "문의 내용은 국외 서비스인 FormSubmit(formsubmit.co)을 거쳐 당사 메일로 전달됩니다.",
+   "Form submissions are delivered to our mailbox by FormSubmit (formsubmit.co), a service outside your country.",
+   "Form submissions are delivered to our mailbox by FormSubmit (formsubmit.co), a service outside your country."
+  ],
+  "n036": [
+   "Your rights",
+   "이용자의 권리",
+   "Your rights",
+   "Your rights"
+  ],
+  "n037": [
+   "You may refuse consent (the form then cannot be used), or ask to access, correct or delete your data.",
+   "동의를 거부할 수 있으며(이 경우 문의 폼 이용 불가), 개인정보의 열람·정정·삭제를 요청할 수 있습니다.",
+   "You may refuse consent (the form then cannot be used), or ask to access, correct or delete your data.",
+   "You may refuse consent (the form then cannot be used), or ask to access, correct or delete your data."
+  ],
+  "n038": [
+   "Contact",
+   "문의처",
+   "Contact",
+   "Contact"
+  ],
+  "n039": [
+   "info@dreambridgegroup.org",
+   "info@dreambridgegroup.org",
+   "info@dreambridgegroup.org",
+   "info@dreambridgegroup.org"
+  ],
+  "n040": [
+   "This website does not use advertising or analytics cookies.",
+   "이 웹사이트는 광고·분석 쿠키를 사용하지 않습니다.",
+   "This website does not use advertising or analytics cookies.",
+   "This website does not use advertising or analytics cookies."
+  ],
+  "n041": [
+   "Browser storage",
+   "브라우저 저장소",
+   "Browser storage",
+   "Browser storage"
+  ],
+  "n042": [
+   "Your language choice is saved in your browser (local storage). You can remove it in your browser settings.",
+   "선택한 언어를 브라우저(로컬 저장소)에 저장합니다. 브라우저 설정에서 삭제할 수 있습니다.",
+   "Your language choice is saved in your browser (local storage). You can remove it in your browser settings.",
+   "Your language choice is saved in your browser (local storage). You can remove it in your browser settings."
+  ],
+  "n043": [
+   "External services",
+   "외부 서비스",
+   "External services",
+   "External services"
+  ],
+  "n044": [
+   "Fonts load from Google Fonts, so your IP address is sent to Google. The inquiry form uses FormSubmit.",
+   "글꼴을 Google Fonts에서 불러오므로 IP 주소가 Google에 전달됩니다. 문의 폼은 FormSubmit을 사용합니다.",
+   "Fonts load from Google Fonts, so your IP address is sent to Google. The inquiry form uses FormSubmit.",
+   "Fonts load from Google Fonts, so your IP address is sent to Google. The inquiry form uses FormSubmit."
   ]
  },
  "pages": {
@@ -1870,6 +2134,90 @@ window.I18N={
     "Эта страница Dream Bridge Group находится в разработке.",
     "Dream Bridge Group-тың бұл беті дайындалуда."
    ]
+  },
+  "about": {
+   "title": [
+    "About Us | Dream Bridge Group",
+    "회사 소개 | Dream Bridge Group",
+    "О компании | Dream Bridge Group",
+    "Біз туралы | Dream Bridge Group"
+   ],
+   "desc": [
+    "About Us — Dream Bridge Group",
+    "회사 소개 — Dream Bridge Group",
+    "О компании — Dream Bridge Group",
+    "Біз туралы — Dream Bridge Group"
+   ]
+  },
+  "education": {
+   "title": [
+    "Education | Dream Bridge Group",
+    "교육 | Dream Bridge Group",
+    "Образование | Dream Bridge Group",
+    "Білім беру | Dream Bridge Group"
+   ],
+   "desc": [
+    "Education — Dream Bridge Group",
+    "교육 — Dream Bridge Group",
+    "Образование — Dream Bridge Group",
+    "Білім беру — Dream Bridge Group"
+   ]
+  },
+  "services": {
+   "title": [
+    "Business Services | Dream Bridge Group",
+    "비즈니스 서비스 | Dream Bridge Group",
+    "Бизнес-услуги | Dream Bridge Group",
+    "Бизнес қызметтері | Dream Bridge Group"
+   ],
+   "desc": [
+    "Business Services — Dream Bridge Group",
+    "비즈니스 서비스 — Dream Bridge Group",
+    "Бизнес-услуги — Dream Bridge Group",
+    "Бизнес қызметтері — Dream Bridge Group"
+   ]
+  },
+  "news": {
+   "title": [
+    "News & Insights | Dream Bridge Group",
+    "뉴스 & 인사이트 | Dream Bridge Group",
+    "Новости и аналитика | Dream Bridge Group",
+    "Жаңалықтар мен талдау | Dream Bridge Group"
+   ],
+   "desc": [
+    "News & Insights — Dream Bridge Group",
+    "뉴스 & 인사이트 — Dream Bridge Group",
+    "Новости и аналитика — Dream Bridge Group",
+    "Жаңалықтар мен талдау — Dream Bridge Group"
+   ]
+  },
+  "privacy": {
+   "title": [
+    "Privacy Policy | Dream Bridge Group",
+    "개인정보 처리방침 | Dream Bridge Group",
+    "Политика конфиденциальности | Dream Bridge Group",
+    "Құпиялылық саясаты | Dream Bridge Group"
+   ],
+   "desc": [
+    "Privacy Policy — Dream Bridge Group",
+    "개인정보 처리방침 — Dream Bridge Group",
+    "Политика конфиденциальности — Dream Bridge Group",
+    "Құпиялылық саясаты — Dream Bridge Group"
+   ]
+  },
+  "cookies": {
+   "title": [
+    "Cookie Notice | Dream Bridge Group",
+    "쿠키 안내 | Dream Bridge Group",
+    "Уведомление о cookie | Dream Bridge Group",
+    "Cookie туралы хабарлама | Dream Bridge Group"
+   ],
+   "desc": [
+    "Cookie Notice — Dream Bridge Group",
+    "쿠키 안내 — Dream Bridge Group",
+    "Уведомление о cookie — Dream Bridge Group",
+    "Cookie туралы хабарлама — Dream Bridge Group"
+   ]
   }
  },
  "ui": {
@@ -1880,16 +2228,64 @@ window.I18N={
    "Мәзір"
   ],
   "sent": [
-   "Opening your email app…",
-   "메일 앱을 여는 중입니다…",
-   "Открываем почтовое приложение…",
-   "Пошта қолданбасы ашылуда…"
+   "Your inquiry has been received. We will reply within 2–3 business days.",
+   "문의가 접수되었습니다. 영업일 기준 2~3일 이내에 답변드리겠습니다.",
+   "Ваш запрос получен. Мы ответим в течение 2–3 рабочих дней.",
+   "Сұрауыңыз қабылданды. 2–3 жұмыс күні ішінде жауап береміз."
   ],
   "fill": [
-   "Please fill in your name and email, and agree to the privacy notice.",
-   "이름과 이메일을 입력하고 개인정보 수집에 동의해 주세요.",
-   "Укажите имя и эл. почту и согласитесь на обработку данных.",
-   "Аты-жөніңіз бен эл. поштаңызды енгізіп, келісімді растаңыз."
+   "Please fill in name, email, inquiry type and message, and agree to the privacy policy.",
+   "이름, 이메일, 문의 유형, 메시지를 입력하고 개인정보 수집에 동의해 주세요.",
+   "Заполните имя, эл. почту, тип запроса и сообщение и дайте согласие.",
+   "Аты-жөні, эл. пошта, сұрау түрі мен хабарламаны толтырып, келісім беріңіз."
+  ],
+  "f_name": [
+   "e.g. Minsu Kim",
+   "예: 홍길동",
+   "e.g. Minsu Kim",
+   "e.g. Minsu Kim"
+  ],
+  "f_org": [
+   "e.g. ABC Co., Ltd. (optional)",
+   "예: ABC 주식회사 (선택)",
+   "e.g. ABC Co., Ltd. (optional)",
+   "e.g. ABC Co., Ltd. (optional)"
+  ],
+  "f_country": [
+   "e.g. Korea (optional)",
+   "예: 대한민국 (선택)",
+   "e.g. Korea (optional)",
+   "e.g. Korea (optional)"
+  ],
+  "f_email": [
+   "e.g. name@company.com",
+   "예: name@company.com",
+   "e.g. name@company.com",
+   "e.g. name@company.com"
+  ],
+  "f_msg": [
+   "Tell us your goal, field and timeline.",
+   "검토 중인 사업, 분야, 희망 일정 등을 적어 주세요.",
+   "Tell us your goal, field and timeline.",
+   "Tell us your goal, field and timeline."
+  ],
+  "f_sel": [
+   "Select an inquiry type",
+   "문의 유형을 선택하세요",
+   "Select an inquiry type",
+   "Select an inquiry type"
+  ],
+  "sending": [
+   "Sending…",
+   "전송 중…",
+   "Отправка…",
+   "Жіберілуде…"
+  ],
+  "fail": [
+   "Sending failed. Please email info@dreambridgegroup.org.",
+   "전송에 실패했습니다. info@dreambridgegroup.org(으)로 메일을 보내 주세요.",
+   "Не отправлено. Напишите на info@dreambridgegroup.org.",
+   "Жіберілмеді. info@dreambridgegroup.org мекенжайына жазыңыз."
   ]
  }
 };
