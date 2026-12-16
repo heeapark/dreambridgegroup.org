@@ -52,7 +52,7 @@
         var subject='[Website inquiry] '+(sel?sel.value:'')+' - '+g('name');
         var body='Name: '+g('name')+'\nOrganization: '+g('organization')+'\nCountry: '+g('country')+'\nEmail: '+g('email')+'\nType: '+(sel?sel.value:'')+'\n\n'+g('message');
         note.textContent=D.ui.sending[i]; btn.disabled=true;
-        fetch('https://formsubmit.co/ajax/info@dreambridgegroup.org',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:subject,name:g('name'),email:g('email'),message:body})})
+        fetch('https://formsubmit.co/ajax/45129769bb0b227e57da6bb63a8de97b',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:subject,name:g('name'),email:g('email'),message:body})})
           .then(function(r){return r.json()}).then(function(r){if(String(r.success)!=='true')throw 0; f.reset(); note.textContent=D.ui.sent[i];})
           .catch(function(){note.textContent=D.ui.fail[i];}).then(function(){btn.disabled=false;});
       });
