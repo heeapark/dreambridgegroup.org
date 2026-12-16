@@ -122,3 +122,8 @@ img,svg,video{max-width:100%}
   .split{gap:28px}
   .dbg-gal img{height:200px}
 }
+
+.hp>.dbg-gal,[style*="display:flex"]>.dbg-gal{flex:0 0 100%;width:100%;min-width:0;box-sizing:border-box}
+[style*="flex-wrap:wrap"]>.dbg-gal{margin-top:0}
+.dbg-gal img{min-width:0;aspect-ratio:auto}
+@media(max-width:700px){.dbg-gal,.dbg-gal.two{grid-template-columns:minmax(0,1fr)}}
