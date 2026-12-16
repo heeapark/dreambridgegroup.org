@@ -109,3 +109,16 @@ html,body{overflow-x:clip}
 .dbg-gal img{display:block;width:100%;height:300px;object-fit:cover;border-radius:6px}
 .dbg-gal img[src$="tv1.webp"],.dbg-gal img[src$="tv2.webp"]{object-position:50% 40%}
 @media (max-width:700px){.dbg-gal,.dbg-gal.two{grid-template-columns:1fr}.dbg-gal img{height:220px}}
+
+/* ---- FIX: photos/images never stick out sideways ---- */
+img,svg,video{max-width:100%}
+.photo,.vis,.chd,.dbg-band,.dbg-gal,.dbg-gal img{max-width:100%;box-sizing:border-box}
+.split>*,.mini>*,.pg>*,.dbg-gal>*,[style*="display:grid"]>*,[style*="display:flex"]>.photo{min-width:0}
+.chd img,.vis>img{max-width:100%}
+.dbg-gal img{width:100%;height:300px;object-fit:cover}
+@media(max-width:600px){
+  .vis,.vis.sm{width:100%;max-width:min(340px,100%);height:auto;aspect-ratio:6/5}
+  .mini .vis{width:120px;height:104px;aspect-ratio:auto}
+  .split{gap:28px}
+  .dbg-gal img{height:200px}
+}
